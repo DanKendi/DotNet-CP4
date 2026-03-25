@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ToyStoreAPI</name>
+    </assembly>
+    <members>
+        <member name="M:ToyStoreAPI.Controllers.BrinquedosController.GetAll">
+            <summary>
+            Retorna todos os brinquedos cadastrados.
+            </summary>
+        </member>
+        <member name="M:ToyStoreAPI.Controllers.BrinquedosController.GetById(System.Int32)">
+            <summary>
+            Retorna um brinquedo pelo ID.
+            </summary>
+        </member>
+        <member name="M:ToyStoreAPI.Controllers.BrinquedosController.Create(ToyStoreAPI.Models.Brinquedo)">
+            <summary>
+            Cadastra um novo brinquedo.
+            </summary>
+        </member>
+        <member name="M:ToyStoreAPI.Controllers.BrinquedosController.Update(System.Int32,ToyStoreAPI.Models.Brinquedo)">
+            <summary>
+            Atualiza os dados de um brinquedo existente.
+            </summary>
+        </member>
+        <member name="M:ToyStoreAPI.Controllers.BrinquedosController.Delete(System.Int32)">
+            <summary>
+            Remove um brinquedo pelo ID.
+            </summary>
+        </member>
+    </members>
+</doc>
